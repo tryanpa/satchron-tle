@@ -1,0 +1,6 @@
+# AzEl Guide satellite list. One per line:
+# name, catalog number, downlink MHz, uplink MHz, tone Hz
+# Uplink and tone are optional. Up to 16 satellites. Start a line with # to switch it off.
+ISS, 25544, 437.800, 145.990, 67.0
+SO-50, 27607, 436.795, 145.850, 67.0
+AO-123, 61781, 435.400, 145.850, 67.0
